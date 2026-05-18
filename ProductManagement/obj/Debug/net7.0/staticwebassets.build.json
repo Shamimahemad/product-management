@@ -1,0 +1,46 @@
+{
+  "Version": 1,
+  "Hash": "HGEHj+A3rds7ORdSAvvgzQzlzYJucE0sqx7WRaOsfdQ=",
+  "Source": "ProductManagement",
+  "BasePath": "_content/ProductManagement",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\shami\\Desktop\\ProductManagement\\obj\\Debug\\net7.0\\scopedcss\\bundle\\ProductManagement.styles.css",
+      "SourceId": "ProductManagement",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\shami\\Desktop\\ProductManagement\\obj\\Debug\\net7.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/ProductManagement",
+      "RelativePath": "ProductManagement.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shami\\Desktop\\ProductManagement\\obj\\Debug\\net7.0\\scopedcss\\bundle\\ProductManagement.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\shami\\Desktop\\ProductManagement\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\ProductManagement.bundle.scp.css",
+      "SourceId": "ProductManagement",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\shami\\Desktop\\ProductManagement\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/ProductManagement",
+      "RelativePath": "ProductManagement.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\shami\\Desktop\\ProductManagement\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\ProductManagement.bundle.scp.css"
+    }
+  ]
+}
